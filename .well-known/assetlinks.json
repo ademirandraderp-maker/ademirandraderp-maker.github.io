@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.ademirandraderp_maker.twa",
+        "sha256_cert_fingerprints": ["7F:79:4C:5E:5C:37:6D:2C:40:C3:A3:E3:EB:FC:8D:D4:42:F0:BC:11:FC:12:9A:63:4C:91:A7:08:95:5A:C1:CA"]
+      }
+    }]
