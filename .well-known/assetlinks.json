@@ -5,8 +5,17 @@
       "namespace": "android_app",
       "package_name": "io.github.ademirandraderp_maker.twa",
       "sha256_cert_fingerprints": [
-        "7F:79:4C:5E:5C:37:6D:2C:40:C3:A3:E3:EB:FC:8D:D4:42:F0:BC:11:FC:12:9A:63:4C:91:A7:08:95:5A:C1:CA",
-        "7C:3E:3C:22:DE:83:8C:E1:0F:B4:0C:FD:0A:00:B3:A6:1B:E0:46:D2:36:2D:C1:7C:32:87:DC:10:7C:41:1E:5C"
+        "7F:79:4C:5E:5C:37:6D:2C:40:C3:A3:E3:EB:FC:8D:D4:42:F0:BC:11:FC:12:9A:63:4C:91:A7:08:95:5A:C1:CA"
+      ]
+    }
+  },
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.ademirandraderp_maker.financas",
+      "sha256_cert_fingerprints": [
+        "9E:5E:F2:B3:15:9A:61:A7:A4:93:87:3F:F9:17:0C:2E:BD:37:B3:9D:A2:91:E9:A1:D8:33:FA:06:14:FF:00:60"
       ]
     }
   }
